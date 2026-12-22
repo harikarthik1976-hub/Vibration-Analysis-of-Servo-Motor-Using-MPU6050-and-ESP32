@@ -1,0 +1,1 @@
+# Vibration-Analysis-of-Servo-Motor-Using-MPU6050-and-ESP32
